@@ -1,0 +1,128 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #090909;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  max-width: 480px;
+  min-height: 100vh;
+  margin: auto;
+  padding: 22px;
+}
+
+.header {
+  padding: 15px 0 25px;
+  border-bottom: 1px solid #292929;
+}
+
+.header h1 {
+  margin: 0;
+  color: #d6b46a;
+  font-size: 32px;
+  letter-spacing: 5px;
+}
+
+.header span {
+  color: #aaa;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.hero {
+  padding: 45px 0;
+}
+
+.eyebrow {
+  color: #d6b46a;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.hero h2 {
+  font-size: 38px;
+  line-height: 1.15;
+}
+
+.hero p {
+  color: #aaa;
+  line-height: 1.6;
+}
+
+button {
+  width: 100%;
+  padding: 16px;
+  margin-top: 20px;
+  background: #d6b46a;
+  color: #111;
+  border: 0;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.reward {
+  padding: 25px;
+  background: #181818;
+  border: 1px solid #80683b;
+  border-radius: 14px;
+}
+
+.reward h3 {
+  color: #d6b46a;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.amount {
+  font-size: 38px;
+  font-weight: bold;
+  color: #d6b46a;
+  margin: 18px 0;
+}
+
+.reward p {
+  color: #aaa;
+}
+
+.stamps {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 25px;
+}
+
+.stamp {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 1px dashed #d6b46a;
+  border-radius: 50%;
+  color: #d6b46a;
+}
+
+.register {
+  margin-top: 25px;
+  padding: 20px;
+  background: #181818;
+  border-radius: 12px;
+}
+
+.register p {
+  color: #aaa;
+  line-height: 1.5;
+}
+
+footer {
+  padding: 40px 0 20px;
+  text-align: center;
+  color: #777;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
