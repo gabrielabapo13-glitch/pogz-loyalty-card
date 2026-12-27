@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react'
+import Owner from './Owner'
 import { supabase } from './supabase'
 import { QRCodeSVG } from 'qrcode.react'
 
@@ -233,4 +234,8 @@ export default function App() {
       <footer>POGZ CAR RENTAL · NABUNTURAN</footer>
     </main>
   )
+}export function Root() {
+  return window.location.pathname === '/owner'
+    ? <Owner />
+    : <App />
 }
